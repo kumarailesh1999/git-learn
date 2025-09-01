@@ -1,2 +1,2 @@
 select * from categories
-limit 10;
+limit 20;
