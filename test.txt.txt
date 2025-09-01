@@ -1,0 +1,118 @@
+1- GIT
+->Code History Maintenance – Git maintains a complete history of code changes, line by line (Header section, Body section, Footer section, etc.).
+->Commit Tracking – Git tracks who made each change, along with the commit message, timestamp, and version.
+->Version Control System – Git is a distributed version control system that helps manage source code efficiently across teams.
+
+2-GIT-HUP
+->Centralized Repository – GitHub is a centralized platform where code is stored (hosted).
+->Collaboration & Sharing – Using GitHub, developers can systematically share, manage, and collaborate on project code.
+
+3- git init 
+(Command) - git init 
+-Git creates a hidden directory called .git/ inside your project.
+-This .git folder stores all version history, configuration, and metadata.
+-After git init, you can start tracking files with git add and git commit.
+- git init → used to start version control in a project folder. (Importent)
+We can view hidden files by going to the View option.
+To create a new file, you need to go to the file extension option. (In Project)
+
+
+4- Find configuration list
+(Command) - git config --list
+-The command git config --list is used to view all Git configuration settings currently active.
+
+5-Track Status
+(Command) - git status
+-The git status command in Git shows you the current state of your working directory and staging area.
+
+6- GIT BASH and GIT GUI
+Git Bash – It is a command-line tool used to run Git commands.
+Git GUI – It is a graphical interface for Git where operations are performed through clickable options instead of commands.
+
+7-GIT-PWD
+(Command) - pwd
+Pwd - Present Working Directory
+- Prints the Present working directory (the folder path where you are located).
+
+
+8-Specific Project User Configured Command
+(Command) - git config user.name "Ailesh"
+-> Enter user name
+(Command) - git config user.email "kumar.ailesh1999@gmail.com"
+-> Enter user email
+
+9-Global User Configured Command
+(Command) - git config --global user.email "kumar.ailesh1999@gmail.com"
+-> Enter user email
+(Command) - git config --global user.name "ailesh"
+-> Enter user name
+
+10-To add file specific file
+(Command) - git add file_name
+-git add → Moves changes into the staging area (preparing them for commit).
+-file_name → The specific file you want to stage.
+
+11-To send all files
+(Command) - git add .
+- git add → stages files (prepares them for commit).
+-. (dot) → means current directory and all its subdirectories.
+
+12-To Commits Files
+(Command) - git commit -m "message pass"
+- git commit → Saves the staged changes into the local repository history.
+- -m → Means “message.” You can add a short note describing what the commit does.
+- "message pass" → The actual commit message you write.
+
+13- Enter remote URL
+GIT BASH Show
+$ git push
+fatal: No configured push destination.
+Either specify the URL from the command-line or configure a remote repository using
+
+    git remote add <name> <url>
+
+and then push using the remote name
+
+    git push <name>
+
+Url - https://github.com/kumarailesh1999/Notes_Git.git
+
+git remote add <name> <url> -> Add URL with origin URL
+(Command) - git remote add origin https://github.com/kumarailesh1999/Notes_Git.git 
+
+
+14- Send your local work to the remote repo.
+(Command ) - git push
+- In short: git push = send your local work to the remote repo.
+
+GIT BASH Show
+
+$ git push
+fatal: The current branch master has no upstream branch.
+To push the current branch and set the remote as upstream, use
+
+    git push --set-upstream origin master
+
+To have this happen automatically for branches without a tracking
+upstream, see 'push.autoSetupRemote' in 'git help config'.
+
+
+Select above - git push --set-upstream origin master
+
+Paste In GIT BASH - git push --set-upstream origin master
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
